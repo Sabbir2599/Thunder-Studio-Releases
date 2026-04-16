@@ -28,8 +28,8 @@ Thunder Studio is the mission-critical bridge between web design and motion grap
 - **Export** layout JSONs with zero math required.
 - **Build** native After Effects shape layers with one click.
 
-[Check out the project on GitHub](https://github.com/Sabbir2599/Thunder-Studio-Releases)
+[Visit the official website](https://thethundermotion.web.app/thunder-studio)
 
 ---
 
-&copy; 2026 [Thunder Studio](https://github.com/Sabbir2599/Thunder-Studio-Releases) — *Professional AE Automation.*
+&copy; 2026 [Thunder Studio](https://thethundermotion.web.app/thunder-studio) — *Professional AE Automation.*
